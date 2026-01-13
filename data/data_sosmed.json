@@ -1,0 +1,38 @@
+[
+  {
+    "post_id": "A001",
+    "user": "@ekonomi_update",
+    "text": "Indeks Harga Perdagangan Besar (IHPB) produk makanan melonjak di awal 2025. Perlu waspada inflasi!",
+    "date": "2025-01-05",
+    "topic": "Makanan",
+    "sentiment": "Negatif",
+    "mentions": "@BPS_Statistics"
+  },
+  {
+    "post_id": "A002",
+    "user": "@fashion_daily",
+    "text": "Harga pakaian dan produk kulit terpantau stabil bulan ini. Stok aman untuk lebaran.",
+    "date": "2025-01-08",
+    "topic": "Tekstil",
+    "sentiment": "Positif",
+    "mentions": "@industri_kita"
+  },
+  {
+    "post_id": "A003",
+    "user": "@bapak_pasar",
+    "text": "Duh, harga minuman kemasan mulai naik di tingkat grosir @ekonomi_update. Gimana nih?",
+    "date": "2025-01-10",
+    "topic": "Minuman",
+    "sentiment": "Negatif",
+    "mentions": "@ekonomi_update"
+  },
+  {
+    "post_id": "A004",
+    "user": "@infobisnis",
+    "text": "Analisis IHPB menunjukkan tren kenaikan pada sektor tembakau. Pengusaha mulai khawatir.",
+    "date": "2025-01-12",
+    "topic": "Tembakau",
+    "sentiment": "Netral",
+    "mentions": "@BPS_Statistics"
+  }
+]
